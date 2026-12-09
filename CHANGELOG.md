@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of Technische Alternative (with its trademark notice)
@@ -57,7 +59,8 @@ the notes of the version's GitHub Release.
 - A wall clock set back no longer holds the reads for that long.
 - A device type sent as a number in the answer is recognized.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ta-cmi/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ta-cmi/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-ta-cmi/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-ta-cmi/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-ta-cmi/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-ta-cmi/releases/tag/v0.1.1
