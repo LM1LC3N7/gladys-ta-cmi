@@ -130,5 +130,4 @@ envoyer.
   paramètres et les codes d'unité sont portés en JavaScript.
 - Voir `THIRD_PARTY_NOTICES.md`.
 
-Technische Alternative, C.M.I. et UVR sont des marques de Technische
-Alternative RT GmbH ; ce projet est sans lien avec Technische Alternative.
+Technische Alternative, son logo, C.M.I. et UVR sont des marques de Technische Alternative RT GmbH. Cette intégration est non officielle, sans lien avec Technische Alternative ni approuvée par Technische Alternative RT GmbH.

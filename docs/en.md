@@ -124,6 +124,4 @@ assistant) is refused and nothing is sent.
   parameters and the unit codes are ported to JavaScript.
 - See `THIRD_PARTY_NOTICES.md`.
 
-Technische Alternative, C.M.I. and UVR are trademarks of Technische
-Alternative RT GmbH; this project is not affiliated with Technische
-Alternative.
+Technische Alternative, its logo, C.M.I. and UVR are trademarks of Technische Alternative RT GmbH. This integration is unofficial, is not affiliated with Technische Alternative and is not endorsed or sponsored by Technische Alternative RT GmbH.

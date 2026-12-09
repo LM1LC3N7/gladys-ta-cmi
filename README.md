@@ -78,5 +78,4 @@ code 4 to requests closer than one minute. See `CLAUDE.md` for the rules and
 
 ## License
 
-Apache-2.0, see `LICENSE`. Technische Alternative, C.M.I. and UVR are
-trademarks of Technische Alternative RT GmbH.
+Apache-2.0, see `LICENSE`. Technische Alternative, its logo, C.M.I. and UVR are trademarks of Technische Alternative RT GmbH. This integration is unofficial, is not affiliated with Technische Alternative and is not endorsed or sponsored by Technische Alternative RT GmbH.
